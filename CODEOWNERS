@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @DB-99-Code
+/src/backend/database.py      @DB-99-Code
+/src/backend/routers/auth.py  @DB-99-Code
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @DB-99-Code
